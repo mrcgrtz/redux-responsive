@@ -57,20 +57,20 @@
         "breakpoints"
     ],
     "devDependencies": {
-        "@reduxjs/toolkit": "^2.15.0",
-        "@types/node": "^26.6.6",
-        "@types/react": "^19.3.0",
+        "@reduxjs/toolkit": "^2.16.0",
+        "@types/node": "^26.6.12",
+        "@types/react": "^19.3.4",
         "@types/react-dom": "^19.3.0",
         "eslint-plugin-react-hooks": "^7.1.1",
         "husky": "^9.1.7",
         "immutable": "^5.2.1",
-        "lint-staged": "^17.6.2",
+        "lint-staged": "^17.7.0",
         "react": "^19.3.1",
         "react-dom": "^19.3.1",
         "react-redux": "^9.3.1",
         "redux": "^5.0.1",
         "typescript": "^6.0.3",
-        "vite": "^8.3.8",
+        "vite": "^8.4.4",
         "xo": "^5.0.1"
     },
     "peerDependencies": {
